@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=8 python train_pl.py --batch_size 64 --epochs 100 --lr 1e-4 --model_save_dir "pl_logs" --checkpoint_file 'resnet_50_lr_1e4_cosine_100epochs_pl_label_smoothing_adamw' --save_model_flag True --label_test 'avqa_data/avqa-val.json'

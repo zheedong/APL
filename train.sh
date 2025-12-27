@@ -1,0 +1,1 @@
+python train.py --batch_size 64 --epochs 20 --lr 1e-4 --gpu 9 --model_save_dir check_models --checkpoint_file checkpoint04 --save_model_flag True
