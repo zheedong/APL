@@ -1,3 +1,6 @@
 *.pt
 *.ckpt
 *.json
+*.pyc
+pl_logs/*
+check_models/*
